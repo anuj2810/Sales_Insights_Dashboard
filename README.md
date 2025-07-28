@@ -74,10 +74,20 @@ Made  by **Laiba Ashfaq**
 ## overview:
 ## Over-all insights:
 <img width="450" height="293" alt="image" src="https://github.com/user-attachments/assets/72366f2d-ade9-4e14-a3ce-ca20e638f974" />
+
+
+
 ## Performance-Insights:
 <img width="733" height="355" alt="image" src="https://github.com/user-attachments/assets/322c26a9-773a-48b4-931c-2e2e62a2fddf" />
+
+
+
+
 ## Profit-Analysis:
 <img width="1455" height="702" alt="Screenshot 2025-07-29 015046" src="https://github.com/user-attachments/assets/b163b981-5059-468d-b811-82997af26c0e" />
+
+
+
 ## Key-Insights:
 <img width="1467" height="718" alt="Screenshot 2025-07-29 015023" src="https://github.com/user-attachments/assets/38303410-0737-4a08-ada4-32381b5b7a2b" />
 
